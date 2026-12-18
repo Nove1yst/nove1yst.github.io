@@ -1,3 +1,7 @@
+#### Dec, 2026
+
+[SEAD](https://everywheresafety.github.io/sead/) and [AcFlow](https://arxiv.org/abs/2609.10723) were accepted to **ICLR 2027**!
+
 #### Sep, 2026
 
 [Beyond Steering Vectors (FLAS)](https://flas-ai.github.io) and [ImmersedPrivacy](https://immersed-privacy.github.io) were accepted to **NeurIPS 2026**!

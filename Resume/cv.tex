@@ -242,7 +242,7 @@
 [3pt]
 
 2021 - 2025 & \textbf{Tsinghua University} & Beijing, China \\
-& Bachelor of Engineering in \textit{Vehicle Engineering (Electronic Information)} & GPA: 4.0/4.0 \\
+& Bachelor of Engineering in \textit{Vehicle Engineering (Electronic Information)} & GPA: 3.9/4.0 \\
 % & \small \textit{Honors: [e.g., National Scholarship, Outstanding Graduate]} & \\
 [3pt]
 
@@ -253,6 +253,16 @@
 %Projects
 \setstretch{1.05}
 \section{Research Experience}
+\begin{joblong}{\textsc{SEAD}: A State-Based Perspective on Attack and Defense in Tool-Using Agents}{Jul 2026 - Sept 2026}{Georgia Institute of Technology \ $|$ \ First Author \ $|$ \ \textnormal{\textbf{ICLR 2027}} \ $|$ \ \href{https://everywheresafety.github.io/sead/}{\textnormal{\faGlobe\ \texttt{Website}}}}{Dr. Pan Li}
+\item Formulated agent attack and defense as a \textbf{POMDP} and implemented an \textbf{agent safety testing sandbox} with \textbf{resettable environments, trajectory replay, and executable checks} across filesystem, terminal, database, and web tasks.
+\item Developed \textsc{DART}, an \textbf{evolving attack agent} that refines strategies through execution feedback and tree search, using a \textbf{27B model} to attack commercial agents and achieving \textbf{73.3\% attack success} against GPT-5.6.
+\item Developed \textsc{SAGE}, a \textbf{defender agent}, through \textbf{agentic post-training}, which actively \textbf{investigates environment} for safety evidence and reduces attack success to \textbf{at most 4.0\%} under various adaptive attacks.
+\end{joblong}
+\begin{joblongnoadvisor}{\textsc{AcFlow}: Controlling T2I DiTs via Learned Conditional Activation Flow}{Jul 2026 - Sept 2026}{Georgia Institute of Technology \ $|$ \ First Author \ $|$ \ \textnormal{\textbf{ICLR 2027}} \ $|$ \ \href{https://github.com/Nove1yst/AcFlow}{\textnormal{\faGlobe\ \texttt{Website}}}}
+\item Developed \textsc{AcFlow} as a \textbf{scalable, text-conditioned, continuous-strength control module} for frozen image generators, enabling control toward a \textbf{general-purpose controller} for diffusion transformers.
+\item Scaled concept coverage without per-concept fitting: one controller covers \textbf{15,000+ styles} or \textbf{1,000+ concepts} and \textbf{generalizes} to unseen concepts.
+\item Validated the control interface on \textbf{FLUX and Z-Image}, achieving the \textbf{best intervention--preservation trade-off} among evaluated baselines.
+\end{joblongnoadvisor}
 \begin{joblong}{\textsc{ImmersedPrivacy}: Evaluating VLMs' Privacy Awareness in the Physical World}{Jan 2026 - May 2026}{Georgia Institute of Technology \ $|$ \ First Author \ $|$ \ \textnormal{\textbf{NeurIPS 2026}} \ $|$ \ \href{https://immersed-privacy.github.io}{\textnormal{\faGlobe\ \texttt{Website}}}}{Dr. Pan Li}
 \item Built a \textbf{reusable data generation and evaluation pipeline} in Unity for agent privacy, producing \textbf{400+ interactive audio-visual scenarios across 40+ physical environments} with configurable layouts and social contexts.
 \item Established evaluation quality through \textbf{human-annotated baselines} and controlled scenario augmentation, separating perception failures from privacy reasoning for \textbf{attribution analysis}.
@@ -263,16 +273,6 @@
 \item Revealed \textbf{curved, multi-step, token-dependent steering} trajectories through activation-space analysis, providing empirical evidence that challenges the \textbf{linear representation hypothesis} in activation steering.
 \item Achieved \textbf{zero-shot generalization} to unseen concepts without per-concept tuning, becoming the first learned steering method to consistently outperform prompting on AxBench across Gemma-2-2B/9B.
 \end{joblong}
-\begin{joblong}{\textsc{SEAD}: A State-Based Perspective on Attack and Defense in Tool-Using Agents}{Jul 2026 - Sept 2026}{Georgia Institute of Technology \ $|$ \ First Author \ $|$ \ \href{https://everywheresafety.github.io/sead/}{\textnormal{\faGlobe\ \texttt{Website}}}}{Dr. Pan Li}
-\item Formulated agent attack and defense as a \textbf{POMDP} and implemented an \textbf{agent safety testing sandbox} with \textbf{resettable environments, trajectory replay, and executable checks} across filesystem, terminal, database, and web tasks.
-\item Developed \textsc{DART}, an \textbf{evolving attack agent} that refines strategies through execution feedback and tree search, using a \textbf{27B model} to attack commercial agents and achieving \textbf{73.3\% attack success} against GPT-5.6.
-\item Developed \textsc{SAGE}, a \textbf{defender agent}, through \textbf{agentic post-training}, which actively \textbf{investigates environment} for safety evidence and reduces attack success to \textbf{at most 4.0\%} under various adaptive attacks.
-\end{joblong}
-\begin{joblongnoadvisor}{\textsc{AcFlow}: Controlling T2I DiTs via Learned Conditional Activation Flow}{Jul 2026 - Sept 2026}{Georgia Institute of Technology \ $|$ \ First Author \ $|$ \ \href{https://github.com/Nove1yst/AcFlow}{\textnormal{\faGlobe\ \texttt{Website}}}}
-\item Developed \textsc{AcFlow} as a \textbf{scalable, text-conditioned, continuous-strength control module} for frozen image generators, enabling control toward a \textbf{general-purpose controller} for diffusion transformers.
-\item Scaled concept coverage without per-concept fitting: one controller covers \textbf{15,000+ styles} or \textbf{1,000+ concepts} and \textbf{generalizes} to unseen concepts.
-\item Validated the control interface on \textbf{FLUX and Z-Image}, achieving the \textbf{best intervention--preservation trade-off} among evaluated baselines.
-\end{joblongnoadvisor}
 
 % \begin{joblong}{Accelerated Sequential Flow Matching: A Bayesian Filtering Perspective}{Oct 2025 - Jan 2026}{Georgia Institute of Technology}{Dr. Pan Li}
 % \item Introduced a novel Sequential Flow Matching framework that treats streaming inference as a recursive Bayesian belief update, enabling flow-based models to leverage historical predictions as a principled "warm start" instead of re-sampling from scratch.
@@ -292,12 +292,14 @@
 
 %Experience
 \setstretch{1.05}
+% Allow one extra line on page 1 for the private job-search experience.
+\enlargethispage{\baselineskip}
 \section{Work Experience}
 
 
 \begin{joblongnoadvisor}{Machine Learning Engineer Intern}{Sept 2024 - May 2025}{Infplane AI Ltd. \ $|$ \ Pre-Series A \ $|$ \ approx. CNY 50M raised}
-\item Ran small-scale \textbf{LLM pretraining experiments} with \textbf{Megatron-LM} on OpenWebText.
-\item Prepared pretraining corpora through \textbf{text cleaning, language/length filtering, and LSH-based deduplication}.
+\item Supported \textbf{performance-predictor-guided hyperparameter search} through \textbf{Megatron-LM pretraining experiments}, contributing to a \textbf{$\sim$90\% reduction in search cost}.
+\item Prepared OpenWebText through \textbf{text cleaning, language/length filtering, and LSH-based deduplication}.
 \item Tokenized cleaned corpora and converted them into \textbf{Megatron-LM indexed binary datasets} for training.
 % \item Developed hardware and software of a desktop conversation robot with basic interactions ability
 \end{joblongnoadvisor}

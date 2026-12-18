@@ -5,11 +5,10 @@
     </figure>
     <div class="publication-details">
       <h3 class="publication-title">SEAD: A State-Based Perspective on Attack and Defense in Tool-Using Agents</h3>
-      <!-- Keep SEAD author order aligned with Resume/citations.bib: Junran Wang, Xinjie Shen, Rongzhe Wei, Pan Li. -->
-      <p class="publication-authors"><strong>Junran Wang</strong>*, Xinjie Shen*, Rongzhe Wei, Pan Li</p>
-      <p class="publication-venue"><span class="venue-badge venue-badge--arxiv">arXiv preprint</span></p>
+      <p class="publication-authors">Xinjie Shen*, <strong>Junran Wang</strong>*, Rongzhe Wei, Pan Li</p>
+      <p class="publication-venue"><span class="venue-badge venue-badge--iclr">ICLR 2027</span></p>
       <div class="publication-links">
-        <a class="action-link" href="https://arxiv.org/abs/2609.34518v1">Paper</a>
+        <a class="action-link" href="https://arxiv.org/abs/2609.34518">Paper</a>
         <a class="action-link" href="https://everywheresafety.github.io/sead/">Project</a>
         <a class="action-link" href="https://github.com/EverywhereSafety/SEAD">Code</a>
       </div>
@@ -24,8 +23,8 @@
     </figure>
     <div class="publication-details">
       <h3 class="publication-title">AcFlow: Controlling Text-to-Image Diffusion Transformers via Learned Conditional Activation Flow</h3>
-      <p class="publication-authors"><strong>Junran Wang</strong>*, Zehao Jin*, Tianyu Luan, Xinjie Shen</p>
-      <p class="publication-venue"><span class="venue-badge venue-badge--arxiv">arXiv preprint</span></p>
+      <p class="publication-authors"><strong>Junran Wang</strong>*, Zehao Jin*, Tianyu Luan, Ruixuan Deng, Tian Qiu, Xinjie Shen</p>
+      <p class="publication-venue"><span class="venue-badge venue-badge--iclr">ICLR 2027</span></p>
       <div class="publication-links">
         <a class="action-link" href="https://arxiv.org/abs/2609.10723">Paper</a>
         <a class="action-link" href="https://github.com/Nove1yst/AcFlow">Code</a>
