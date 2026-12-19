@@ -17,6 +17,6 @@ Georgia Institute of Technology
 </div>
 
 <div class="profile-education">
-  <p><span>M.S.</span> Georgia Tech</p>
+  <p><span>M.S.</span> Georgia Tech, 2026</p>
   <p><span>B.E.</span> Tsinghua University, 2025</p>
 </div>

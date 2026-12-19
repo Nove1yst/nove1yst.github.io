@@ -373,6 +373,7 @@ figure, p, h1, h2, h3, h4 { margin: 0; }
 .news-feed h4 { margin: 18px 0 8px; color: #b7c0d1; font: 400 13px / 1.5 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: 1px; text-transform: uppercase; }
 .news-feed h4:not(:first-child) { padding-top: 16px; border-top: 1px solid #5c677455; }
 .news-feed p { font-size: 13px; line-height: 1.7; color: #c4cbd7; }
+.news-feed p + p { margin-top: 10px; }
 .news-feed a { color: #e0d8eb; text-decoration-color: #89709e; }
 .news-feed a:hover { color: var(--violet); }
 .news-feed strong { color: #e4eaf5; }
